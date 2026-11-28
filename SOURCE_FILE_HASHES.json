@@ -1,0 +1,717 @@
+[
+  {
+    "path": ".vscode/extensions.json",
+    "bytes": 75,
+    "sha256": "99ad80dd86d99326e354f18a4a7f77a38434d39dad9c3503b3a9594e08bb01db"
+  },
+  {
+    "path": ".vscode/launch.json",
+    "bytes": 178,
+    "sha256": "314af30527d85081412909337f20badb462068cfd21ce03a89e406df22e38afa"
+  },
+  {
+    "path": ".vscode/settings.json",
+    "bytes": 1420,
+    "sha256": "5981ded79f6ac56755831914197fc39972ccbdae8a0e9ef6b417a75a9b695122"
+  },
+  {
+    "path": "Assembly-CSharp-Editor.csproj",
+    "bytes": 86776,
+    "sha256": "bc99c9136c3b9f8d8d051947cb65050ea81191a58080edf484357f063500055c"
+  },
+  {
+    "path": "Assembly-CSharp.csproj",
+    "bytes": 81547,
+    "sha256": "737706c4b01a599289a6c2740e7fd7177f1d2f383c369cd772f19c12317a5838"
+  },
+  {
+    "path": "Assets/BlueBackground.psd",
+    "bytes": 239148,
+    "sha256": "2e29d9667c4a43be208bed673782e3490c264bdc1e75d458e4252ca9a8477f5c"
+  },
+  {
+    "path": "Assets/BlueBackground.psd.meta",
+    "bytes": 3034,
+    "sha256": "76981df2f7a6851957723b25d1ef11027e0478a3eaf17e16bd4990cfe5d9a924"
+  },
+  {
+    "path": "Assets/Editor/PortfolioWebGLBuild.cs",
+    "bytes": 1261,
+    "sha256": "c3bb4e2784dbe142633a29dba1cc5c2b54b8f8b6142ae83d6fd1f4da5de8d171"
+  },
+  {
+    "path": "Assets/Editor/PortfolioWebGLBuild.cs.meta",
+    "bytes": 243,
+    "sha256": "1a6e15c9e57dd269a825af5d6815d7869f6f03073d734a3b3f72d2db57cfe765"
+  },
+  {
+    "path": "Assets/Editor.meta",
+    "bytes": 172,
+    "sha256": "95208489d6fd1be5e67582cfd875d5d9b1bee2212cc2d265fbd53379505d531b"
+  },
+  {
+    "path": "Assets/EnvironmentSpriteAtlas.psd",
+    "bytes": 488762,
+    "sha256": "fb75928f42ae62575e8320e4b831b04b2e9687c789bc1fd4d790c0b64117021b"
+  },
+  {
+    "path": "Assets/EnvironmentSpriteAtlas.psd.meta",
+    "bytes": 7598,
+    "sha256": "43e6bfa4fccb8defd21a19cda97f31b889c79c64483a0d19d6e555a8b53db9c2"
+  },
+  {
+    "path": "Assets/Parallaxing.cs",
+    "bytes": 2191,
+    "sha256": "914e7a0d19b54fb5bc9c5309d757e3e25f69c428185d93bb3ad7ff814cd0b1cc"
+  },
+  {
+    "path": "Assets/Parallaxing.cs.meta",
+    "bytes": 178,
+    "sha256": "91784c56e1b36961818750f8bd3fc19a4116b4ee4fe180a62f478f7c10f7c0b6"
+  },
+  {
+    "path": "Assets/Resources.meta",
+    "bytes": 172,
+    "sha256": "9daa1c9c1b7c34cb264af06501b85f9cfc8782a434e6fbe1a6469ff0e8df95de"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/2D Character Animator.controller",
+    "bytes": 15173,
+    "sha256": "db96c20af58778725ff9135711244ff84aa758459a8884f431539b594429c954"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/2D Character Animator.controller.meta",
+    "bytes": 95,
+    "sha256": "1e31b96a6875ba399dc3307e0dfa90d257f02f3c9b81248fb9653add08a0e933"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Crouch.anim",
+    "bytes": 4298,
+    "sha256": "360522d585b22afc4da226885beeb32328f4134a1c80f68cce980bef74751f4b"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Crouch.anim.meta",
+    "bytes": 95,
+    "sha256": "a34057c78f9ee14909c02a8ecee61ec8b95705c4e69c8b6b18b52f01b2bdea0f"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Crouching Walk.anim",
+    "bytes": 6340,
+    "sha256": "10d1c191407308be6112d020bc4f34c6b0262002c47b4823787ab24a1bd3df06"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Crouching Walk.anim.meta",
+    "bytes": 95,
+    "sha256": "e01981268425b2303374e47e40424f790e436977d4870fb3cc0985eee1f3acb3"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Falling.anim",
+    "bytes": 1188,
+    "sha256": "a5923abc20f828381eb34290281c53e9cdc2f29d3b4618cc6096726b351db1c1"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Falling.anim.meta",
+    "bytes": 95,
+    "sha256": "2a50eb3600fe88ee0af5be06893ce84f1c35ce00a943d16406765ad1cfeff779"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Idle.anim",
+    "bytes": 4136,
+    "sha256": "70004b4b6978a6ff06cb93fe198242118bde849737a16b9a8fa0d851a2dc8bb4"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Idle.anim.meta",
+    "bytes": 95,
+    "sha256": "21de493e359cc58c39d8b163bd9fe1427f39651233f584bcd8a4a2c636a0d342"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Jump 1.anim",
+    "bytes": 1187,
+    "sha256": "dc1ab6e40d8b51e8ef13e1f959c44b64f949de04bab141130f1cf761a806e5d2"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Jump 1.anim.meta",
+    "bytes": 95,
+    "sha256": "752b8d7b2d55569d4818d03711f0442e00b4d0180156b531fbeeaa5dfe876b3a"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Jump 10.anim",
+    "bytes": 1188,
+    "sha256": "acd3901dbf5f1761a358a33ccef22551a6c3c195422fd7d942ac6bd1afca4b6b"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Jump 10.anim.meta",
+    "bytes": 95,
+    "sha256": "391ba135357fb0cfe0cb83ab48939c00efb096029eba233c9120557320833f4e"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Jump 11.anim",
+    "bytes": 1188,
+    "sha256": "1052f92c4b39d172afb8523dd9cdc401b2836e96267985fd6d16d3156a4d9a1d"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Jump 11.anim.meta",
+    "bytes": 95,
+    "sha256": "d57ab17fbb32e6383ff6d8084d8993ae47d058ab64d9ca9f665c9832c097a8ac"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Jump 2.anim",
+    "bytes": 1187,
+    "sha256": "4426d7c28d2eec3543d954b14e356d84ad41467a6e2f461df6188a448873ef31"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Jump 2.anim.meta",
+    "bytes": 95,
+    "sha256": "61358fd075ecee5d49389ee58757729202604c39751a5d76c6588d4890f0dac1"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Jump 3.anim",
+    "bytes": 1187,
+    "sha256": "76941aaab71ce5990aa9b4eadbd91f3b14c4c0d80c0eb04c8fd7c19527a8cd57"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Jump 3.anim.meta",
+    "bytes": 95,
+    "sha256": "f52349405ebcec86168c31cf6c19ceae0173ecf7f3d2dd99ea68842f946a25e2"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Jump 4.anim",
+    "bytes": 1187,
+    "sha256": "2db44465fb63ad9a2681d8fd39a683ec371584acad31716c9962052b4c82eb37"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Jump 4.anim.meta",
+    "bytes": 95,
+    "sha256": "6cbcf0d6799aefb98a12e845064e441f8544f8ec3f3f2918d0925fbe973769f0"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Jump 5.anim",
+    "bytes": 1187,
+    "sha256": "21636cfeb938079d5084157fb0023ab57b7f0d94ad5985cbc7be807c7dcc0556"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Jump 5.anim.meta",
+    "bytes": 95,
+    "sha256": "74a78346030bebe32fafe49a45c8869a046ea0b77c258b81d96a67ff95a66ab8"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Jump 6.anim",
+    "bytes": 1187,
+    "sha256": "5c834cf9ea1b262aeba703b9ec945aab27c0ca00c8dd0f0915de48d0d05b3a8b"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Jump 6.anim.meta",
+    "bytes": 95,
+    "sha256": "51241644c8916b11af8cf6a4834602539f3bd2d3657ac80cbfd1a18e39764804"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Jump 7.anim",
+    "bytes": 1187,
+    "sha256": "7cd2165cf4b936a76e34a83f6d53c9cb7c56994b7ca48f52dd5d6a1f74fd2631"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Jump 7.anim.meta",
+    "bytes": 95,
+    "sha256": "80b888a1c18027577904da7acd5ed8a5eb94772b68867928accd24d306806c2e"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Jump 8.anim",
+    "bytes": 1187,
+    "sha256": "62fd96a7c7daec905cd3262679a64822b555e7a7705e3c77e4c3b99342875f92"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Jump 8.anim.meta",
+    "bytes": 95,
+    "sha256": "92f3f2f6912348b5b4d0f424ded036b13ff9093100eccb9a1d1110d081d3f4ed"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Jump 9.anim",
+    "bytes": 1187,
+    "sha256": "d1097c05a62e82d3b57d478a07352f9a347fa7f8f1e59c7d005cbaba9a3b6ec5"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Jump 9.anim.meta",
+    "bytes": 95,
+    "sha256": "381234fd088e4f7f5b93e8751a9d16ffb12fbdb226146dc792dd99b76804a9f1"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Run.anim",
+    "bytes": 2724,
+    "sha256": "7f313c444c1198bc9e338b33e7b418f0f8f000fb2ae63e1e22b1b3486e6ea802"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Run.anim.meta",
+    "bytes": 95,
+    "sha256": "cca12eb37d9f9b1e869bfe5d4ea4a27d1f11d74a8b293501ad062d92773b8c0d"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Walk.anim",
+    "bytes": 2725,
+    "sha256": "701f16fbc58faa7b4d55d029815a5fc7f1f0b17fb8d931c6754c1393a3e4b925"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations/Walk.anim.meta",
+    "bytes": 95,
+    "sha256": "f355e9b57ff41f33f99f74b492b50cf6a66c5b442e8b40b1c6c6533aa3e98a9b"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Animations.meta",
+    "bytes": 107,
+    "sha256": "51f0c5255f75b4f72fc18f03c5e1ea31b65ef2762bc9822413d332c7fe5f5054"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Materials/sprite_lit.mat",
+    "bytes": 748,
+    "sha256": "3789c30c65ceab2e813dba35894cac1d2bae14a35953574ce403b7e171cbdc61"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Materials/sprite_lit.mat.meta",
+    "bytes": 95,
+    "sha256": "bc98e48eb2a5107f5964e33e21f387319d50c411b0ee817602b91806972a4746"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Materials.meta",
+    "bytes": 107,
+    "sha256": "c661a4eaafe5be5265618e1cf52e6e67229c5e21886fc520a7a25eba9bdba301"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Physics Materials/Bouncy Box.physicsMaterial2D",
+    "bytes": 239,
+    "sha256": "4c75661e4ed1a7c6fc38a3deedf2e0572d25ccebabb9633a1ecd9c63802996d4"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Physics Materials/Bouncy Box.physicsMaterial2D.meta",
+    "bytes": 95,
+    "sha256": "7b8727b05eb4142bd724c24261dfae5084e50820afeaa4243d64c8856964c47c"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Physics Materials/Slippery.physicsMaterial2D",
+    "bytes": 219,
+    "sha256": "9275f551e2c5f9af3838f8dbf6e387225805b174bd0d98800fb478ce9f301463"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Physics Materials/Slippery.physicsMaterial2D.meta",
+    "bytes": 95,
+    "sha256": "afa0a0ae2c2f213c5f2f408b19ef8c06d09c8c3cf946cab4d021096996f2d763"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Physics Materials.meta",
+    "bytes": 107,
+    "sha256": "5f15df633774e1d81f4adac645c4646d182909b32663e541fa834653ec7e9747"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Prefabs/Crate.prefab",
+    "bytes": 2466,
+    "sha256": "4349aac9bd99b2b78ee8ba7644ef322de07f8cc32825ff1254bbdaf24002cd76"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Prefabs/Crate.prefab.meta",
+    "bytes": 95,
+    "sha256": "7df0b449ea93ef3c68da29a781df24b37999edf7bc746f92efe8f5176b11405a"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Prefabs/Player.prefab",
+    "bytes": 5515,
+    "sha256": "52d05bd9cb3aebcd77677061e518f441691e46e3362d420d5996ee5a94584acb"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Prefabs/Player.prefab.meta",
+    "bytes": 95,
+    "sha256": "d0cdf61fc033c7fe5f6e75dd8c235d2738729f51761ae46f06d4a627bcbea082"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Prefabs/slider.prefab",
+    "bytes": 1386,
+    "sha256": "e50e7e1fdead2b4743041bbb24fa3b44947307dfbacc5be2ee0653fbaa64f6a8"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Prefabs/slider.prefab.meta",
+    "bytes": 95,
+    "sha256": "c016342dd38ca0e25fd13ef49d5060671aece614c706e33ccfa394112f7cec8c"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Prefabs.meta",
+    "bytes": 107,
+    "sha256": "0bc660626cac1c14353a3517ff40d8a4daac93800f2dd90ad85689fa7528c015"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Scripts/Camera2DFollow.cs",
+    "bytes": 1323,
+    "sha256": "63869899476f545b55b35d2912095bc5bba63298f651886acbba930c1cbb420e"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Scripts/Camera2DFollow.cs.meta",
+    "bytes": 178,
+    "sha256": "16ccd72f28ec1604ad4a022613fdeb961a4d2ef12f4436642d2e79f1e13ee3fb"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Scripts/CameraFollow.cs",
+    "bytes": 2514,
+    "sha256": "28df35c098f82d2db04663b9a6f08574ba70bc5533321723b2043a7e41366169"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Scripts/CameraFollow.cs.meta",
+    "bytes": 178,
+    "sha256": "6337093a564c8c1d74edd9984373b0bb55d0bf60027a27d4b7bbaa0f689b8816"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Scripts/Platformer2DUserControl.cs",
+    "bytes": 942,
+    "sha256": "ded2fc958a817fbd1f0ba7b46e52a03f16d4ef495782c3bd4edb553a1b2a509a"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Scripts/Platformer2DUserControl.cs.meta",
+    "bytes": 178,
+    "sha256": "9094b061ca1da803463fb49621696f4bce43bb65bcd7f6e33f4363a7173a064b"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Scripts/PlatformerCharacter2D.cs",
+    "bytes": 3544,
+    "sha256": "9a50f9de65c008b25a3cbec13a680fdbbe83b2bc327dd610eac942ebeff5bd13"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Scripts/PlatformerCharacter2D.cs.meta",
+    "bytes": 178,
+    "sha256": "662fe0e339e6fa59cde11e9adda4f1b82cd5c8b7b7db3f2255e8a24b47800fb6"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Scripts/Restarter.cs",
+    "bytes": 224,
+    "sha256": "60aa366f7ca6c5a407a191657129b3e0126271061e184edf0b14844fcf11fd16"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Scripts/Restarter.cs.meta",
+    "bytes": 178,
+    "sha256": "c93c3ac8afa443d945ef0395b881341f47accaba65d169b55a6be74f219fd06d"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Scripts.meta",
+    "bytes": 107,
+    "sha256": "6395236a4f8cfda41724fc1d49abad78f69fd80c2a10eb7cdef88466eb19da75"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Sprites/Character/robotBoy_crouch.png",
+    "bytes": 679314,
+    "sha256": "d7eeebebe0cd3d0053632d0757682f5b6f8ec6b467bf8568c575b1b8d3a50bd3"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Sprites/Character/robotBoy_crouch.png.meta",
+    "bytes": 16538,
+    "sha256": "7b843d57b4a56c3daa6c1a17d077c6190591a5137237f6771c4b55cb84b06cca"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Sprites/Character/robotBoy_death.png",
+    "bytes": 1125596,
+    "sha256": "6c1c600206ceb357e2d4014f6bb180a1bc727a78747a2fae05f64a8d11ba7377"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Sprites/Character/robotBoy_death.png.meta",
+    "bytes": 19937,
+    "sha256": "7db054857508d64be72ff240769a42f0812afc17fea579a116ea5131550b6e6f"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Sprites/Character/robotBoy_idle.png",
+    "bytes": 980757,
+    "sha256": "110d9c678fd72121e3c98f1f4e1a5029e2c97522b9985284433bddd15849010d"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Sprites/Character/robotBoy_idle.png.meta",
+    "bytes": 20767,
+    "sha256": "cbf537c377c65393f1c0530bceca15ad78d86d2b46a858c8235aa16af787dfb2"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Sprites/Character/robotBoy_jump.png",
+    "bytes": 802260,
+    "sha256": "a236b7cad31da79e797f9a16a7eabf8e8aa54c88230cba172dda618f7ed06417"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Sprites/Character/robotBoy_jump.png.meta",
+    "bytes": 19281,
+    "sha256": "3220ca67af6e2cfc80369d71dbf8de9ff25b79944e65bd6b599c572091e379f3"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Sprites/Character/robotBoy_roll.png",
+    "bytes": 814006,
+    "sha256": "0259d881d9a9b6a3585c1905563177a0f093bdb3ba7341bd3df26d864d70fefd"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Sprites/Character/robotBoy_roll.png.meta",
+    "bytes": 18132,
+    "sha256": "eb0e1da26ce2c7225596b327934a6d1ddd21ccde0b21bf08f579fd64a08d5db2"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Sprites/Character/robotBoy_run.png",
+    "bytes": 511982,
+    "sha256": "28e1722638987ccbb4ac086ef0ff87f8f41cfed4fae00662381f89719b4ae24b"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Sprites/Character/robotBoy_run.png.meta",
+    "bytes": 13486,
+    "sha256": "3428ec2c66f4601211a3f3545992b922bd5c3bf7fe83f60a72e07257ff06273e"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Sprites/Character/robotBoy_walk.png",
+    "bytes": 471629,
+    "sha256": "9f62f9b73674483487c9ea512b55cec50600ac97bd5d66ecd715ff35f42bcd68"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Sprites/Character/robotBoy_walk.png.meta",
+    "bytes": 13534,
+    "sha256": "56ae22dc89af19ce96e0a0c955583475d05f457445ea53522f8d72bac6c6744e"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Sprites/Character.meta",
+    "bytes": 107,
+    "sha256": "4c5aa9cd4a4969afb03d95250d98feb566e5673cf9671a9fcdaec8a1a30c1a2f"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Sprites/prototype_blue_32x32.png",
+    "bytes": 24474,
+    "sha256": "647768f00d2c18c6ff6bf9313c429904193772d46bd0faddfe142e4e52d2e59c"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Sprites/prototype_blue_32x32.png.meta",
+    "bytes": 4466,
+    "sha256": "4bb84e28f9e01d3e9960da1a7c8674d7d95e983cd2456a67107ab47059fce405"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Sprites/prototype_green_2x2.png",
+    "bytes": 475,
+    "sha256": "40b3c126e2bf5b2d2258ddcfadd37041d9c66baf9aee1eb2f3c49d287758b2a8"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Sprites/prototype_green_2x2.png.meta",
+    "bytes": 4457,
+    "sha256": "3e3438c0c3a99632d3feeaf2d02b416bdeeacec67f378e04d569f42795479315"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Sprites/prototype_grey_4x1.png",
+    "bytes": 15483,
+    "sha256": "ab9471f11a22a00efdc7e77f60d40692c00a6288a8ae1bae2e8c2e5234e2be0f"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Sprites/prototype_grey_4x1.png.meta",
+    "bytes": 4459,
+    "sha256": "f34d6c4a0e88ff188bf20d0d1dc2b43809b164c2d00402f08a938fd81bddd503"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Sprites/prototype_red_4x1.png",
+    "bytes": 15930,
+    "sha256": "a31c49338b72fd8cfa51b068eac3e2f8de98d4d6d51ee3675c29312b4f31152e"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Sprites/prototype_red_4x1.png.meta",
+    "bytes": 4455,
+    "sha256": "a63ee74a895ad88e06a5ba02cdbb1c8ac62c48f4b80629be8707fadb847b42e3"
+  },
+  {
+    "path": "Assets/Sample Assets/2D/Sprites.meta",
+    "bytes": 107,
+    "sha256": "9d03dfdb92dea647f398e2be90fe322e3590aad37bd53ad416f549eb3a8fedb9"
+  },
+  {
+    "path": "Assets/Sample Assets/2D.meta",
+    "bytes": 107,
+    "sha256": "416d7183fb92b5fa88f27e72b6e73f34dd72983186fe61cd44d0dae39a6ebfdc"
+  },
+  {
+    "path": "Assets/Sample Assets/Characters/Third Person Character/Models/Materials.meta",
+    "bytes": 107,
+    "sha256": "06ed898b4106d636d8f3b516529eb65f5978a495ba5f041e0174301869b1fae3"
+  },
+  {
+    "path": "Assets/Sample Assets/Characters/Third Person Character/Models.meta",
+    "bytes": 107,
+    "sha256": "ea2d0e723aedcd5d29f456101a38484a3c3254c5b25d93217d8ef5302599ea8f"
+  },
+  {
+    "path": "Assets/Sample Assets/Characters/Third Person Character.meta",
+    "bytes": 107,
+    "sha256": "549b9b5732abf4e3659a453528c4319a8b4bfbed8aa5d857fe0f00df3663bc62"
+  },
+  {
+    "path": "Assets/Sample Assets/Characters.meta",
+    "bytes": 107,
+    "sha256": "abd81876abfbf9a3dd495528b5a31edbad85e4bdd10149eeb750b91654a70193"
+  },
+  {
+    "path": "Assets/Sample Assets/Effects/Toon Shading/Sources.meta",
+    "bytes": 107,
+    "sha256": "e4c83c1f87a344b5e5ef459efd7a078e6c978a9f0f356cfb767587c84055667a"
+  },
+  {
+    "path": "Assets/Sample Assets/Effects/Toon Shading.meta",
+    "bytes": 107,
+    "sha256": "6818b56b4a1f1e1b8250a638b2ad50868251a3ca4fd84d79bc99e29c9d6a1020"
+  },
+  {
+    "path": "Assets/Sample Assets/Effects.meta",
+    "bytes": 107,
+    "sha256": "edde1fe99edfa1bda6bb667396cc13bb9c31b2982449eec44e100f2170aca2be"
+  },
+  {
+    "path": "Assets/Sample Assets.meta",
+    "bytes": 107,
+    "sha256": "6f2e1a1ee966a29e93762979bc10d06a21d399fe5aa4f7d5b0b9535ec541c2dd"
+  },
+  {
+    "path": "Assets/Scene1.unity",
+    "bytes": 27123,
+    "sha256": "5e67141d796e0d0f0911c2ff218209d81901a8ca9c388fb0adba2c939db7ac05"
+  },
+  {
+    "path": "Assets/Scene1.unity.meta",
+    "bytes": 90,
+    "sha256": "afaa5ca11393cee09c86c62fc71bf7c80cce5b35958987ce2308a2fd61b95a3b"
+  },
+  {
+    "path": "Assets/Tiling.cs",
+    "bytes": 3273,
+    "sha256": "58d14da5ca3d21be546bac168325abfba950a8971a05496559fd9ea03fc0fe08"
+  },
+  {
+    "path": "Assets/Tiling.cs.meta",
+    "bytes": 178,
+    "sha256": "e35be2eb6b923dcbcd1702f3253a381215e9e7c5e1d489538c77f424ee4317e2"
+  },
+  {
+    "path": "Packages/manifest.json",
+    "bytes": 1485,
+    "sha256": "701dc7c9af48c87fc357008e5a102df2b0dd1c3d3e18372e770d845545f7a5d6"
+  },
+  {
+    "path": "Packages/packages-lock.json",
+    "bytes": 6716,
+    "sha256": "b35bf288c4d6b9990430cc8e86d3ee3528553dcb2611066ca844ab78f563a619"
+  },
+  {
+    "path": "ProjectSettings/AudioManager.asset",
+    "bytes": 233,
+    "sha256": "70ea0f6f4f4022b3447d9b2e601ace3578f6699e466efa78d46ca85834dca348"
+  },
+  {
+    "path": "ProjectSettings/ClusterInputManager.asset",
+    "bytes": 114,
+    "sha256": "40e65dd214bf254955d2c8829ca8ce2130fd3510485560ce012e9a1ddd93e623"
+  },
+  {
+    "path": "ProjectSettings/DynamicsManager.asset",
+    "bytes": 665,
+    "sha256": "38c7a4e103cd2a23c979cf93f6d9d7f1c276c8cd18833df3cb9455b87d4969c1"
+  },
+  {
+    "path": "ProjectSettings/EditorBuildSettings.asset",
+    "bytes": 138,
+    "sha256": "1bd7cec28b6c8254f5e9d24cfb016eefd944315f30f9ef54fa36fdab5ec8c866"
+  },
+  {
+    "path": "ProjectSettings/EditorSettings.asset",
+    "bytes": 354,
+    "sha256": "35b9f7c99a74c6683ed95c948b3dcb99c06083089be1738c2c912d71932f1d7b"
+  },
+  {
+    "path": "ProjectSettings/GraphicsSettings.asset",
+    "bytes": 2396,
+    "sha256": "b9d88e13717243f68348fad00c769a26994448b81213fba0eebada76421d1986"
+  },
+  {
+    "path": "ProjectSettings/InputManager.asset",
+    "bytes": 4897,
+    "sha256": "90495aa32edab778948e6a9f599e14a449e83d2516c3549c6e8789bc4387f0af"
+  },
+  {
+    "path": "ProjectSettings/MemorySettings.asset",
+    "bytes": 1192,
+    "sha256": "1e8379a461b10ae09f3f696911088c16875d63e87ed5f2d95df9e1892703f9fd"
+  },
+  {
+    "path": "ProjectSettings/NavMeshAreas.asset",
+    "bytes": 1907,
+    "sha256": "5f6c985fd02ce96772d71c9e35af6e5484b8efbdc6f5d0f14772d68525b27b96"
+  },
+  {
+    "path": "ProjectSettings/NavMeshLayers.asset",
+    "bytes": 1907,
+    "sha256": "5f6c985fd02ce96772d71c9e35af6e5484b8efbdc6f5d0f14772d68525b27b96"
+  },
+  {
+    "path": "ProjectSettings/NetworkManager.asset",
+    "bytes": 151,
+    "sha256": "46395def99a6b5ae38ebb19b3e18f75215a9d4172c219361521a5a51e051f386"
+  },
+  {
+    "path": "ProjectSettings/Packages/com.unity.services.core/Settings.json",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "ProjectSettings/Physics2DSettings.asset",
+    "bytes": 826,
+    "sha256": "73da948b2858d3f29143381b260c980ee90f345315bfc5f689dcd85cde67fd9c"
+  },
+  {
+    "path": "ProjectSettings/PresetManager.asset",
+    "bytes": 146,
+    "sha256": "29c125923fe6e29f90190d4fce1c82d660e7051546e2c9d02908d18c9cf2436c"
+  },
+  {
+    "path": "ProjectSettings/ProjectSettings.asset",
+    "bytes": 21836,
+    "sha256": "8c04340e0b9d3539fc8814d6712d386033efbea8d46d322f773077c54fc54e87"
+  },
+  {
+    "path": "ProjectSettings/ProjectVersion.txt",
+    "bytes": 85,
+    "sha256": "b51164d22c4d2716ba8aee7f0b59d6b7dd0efa8552fd1db2a8c3b123fae3a1ec"
+  },
+  {
+    "path": "ProjectSettings/QualitySettings.asset",
+    "bytes": 3026,
+    "sha256": "96df6a0e1de0437c079deb732e8a96931c481776991ff038450c09bec38cca92"
+  },
+  {
+    "path": "ProjectSettings/TagManager.asset",
+    "bytes": 1025,
+    "sha256": "518439b82e4c4de837990c2898c5960c9ab2a5d5e2b5096ef96dc60ba77f0008"
+  },
+  {
+    "path": "ProjectSettings/TimeManager.asset",
+    "bytes": 175,
+    "sha256": "eb03853b19e30766d10384e37a704f0d6040d79e60a085de2b69f5afa13cdaca"
+  },
+  {
+    "path": "ProjectSettings/UnityConnectSettings.asset",
+    "bytes": 943,
+    "sha256": "1e095029cf5f4639bbfe5212b1d9b85bf309cae6173405071535519937734d26"
+  },
+  {
+    "path": "ProjectSettings/VFXManager.asset",
+    "bytes": 465,
+    "sha256": "3f31266c7c1910447586e71b041dabd58d8371715ac3142d3e38ace46121f4ab"
+  },
+  {
+    "path": "ProjectSettings/VersionControlSettings.asset",
+    "bytes": 188,
+    "sha256": "e7bda45bf7a394745fee1316e6c71fa676004d591ad1f3aa247fd3e4ceb86071"
+  },
+  {
+    "path": "README.md",
+    "bytes": 193,
+    "sha256": "6d7fc710ef131b3cc392e93bd1818b640e98fff2caef078bb65cae82d429bdf3"
+  },
+  {
+    "path": "SOURCE_PROVENANCE.md",
+    "bytes": 226,
+    "sha256": "0030574d331ce6c0d32048bbd996a8b34f3d08148855996f6d9f3a76b3774c13"
+  },
+  {
+    "path": "platformer-original.sln",
+    "bytes": 1414,
+    "sha256": "98271ddb729630d2a44c5b6df4a03ddb4e9ac6e1b3be913f250d4f755f6ddf9e"
+  },
+  {
+    "path": "portfolio-scenes.txt",
+    "bytes": 20,
+    "sha256": "73f7e55e2a41ecb7e90c7971f9d8a07bd2eeded9fc026546072669d60ead1ffe"
+  }
+]
